@@ -1,0 +1,137 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    margin: 0;
+    padding: 24px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #101014, #25212a);
+    color: #ffffff;
+    font-family: Arial, sans-serif;
+}
+
+.player {
+    width: 100%;
+    max-width: 360px;
+    padding: 30px 25px;
+    text-align: center;
+    background: #1d1b22;
+    border: 1px solid #39333e;
+    border-radius: 22px;
+    box-shadow: 0 18px 50px #00000066;
+}
+
+.eyebrow {
+    margin: 0;
+    color: #d6ad60;
+    font-size: 11px;
+    letter-spacing: 4px;
+}
+
+h1 {
+    margin: 10px 0 22px;
+    color: #d6ad60;
+    font-size: 28px;
+}
+
+.cover {
+    width: 180px;
+    height: 180px;
+    margin: 0 auto 22px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    background: radial-gradient(circle, #51405b, #211c29 70%);
+    border: 5px solid #d6ad60;
+    color: #f5d99e;
+    font-size: 85px;
+    animation: rotate 8s linear infinite;
+    animation-play-state: paused;
+}
+
+.cover.playing {
+    animation-play-state: running;
+}
+
+@keyframes rotate {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+}
+
+h2 {
+    margin: 8px 0;
+    font-size: 21px;
+}
+
+.subtitle {
+    margin: 0 0 25px;
+    color: #aaa4b0;
+    font-size: 13px;
+}
+
+.controls {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+}
+
+button {
+    width: 48px;
+    height: 48px;
+    border: 0;
+    border-radius: 50%;
+    background: #39333e;
+    color: white;
+    font-size: 19px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #55485d;
+}
+
+.play-button {
+    width: 60px;
+    height: 60px;
+    background: #d6ad60;
+    color: #17141a;
+    font-size: 23px;
+}
+
+.play-button:hover {
+    background: #f0cc83;
+}
+
+.volume-area {
+    margin-top: 25px;
+    text-align: left;
+}
+
+.volume-area label {
+    color: #d6ad60;
+    font-size: 13px;
+}
+
+input[type="range"] {
+    width: 100%;
+    margin-top: 10px;
+    accent-color: #d6ad60;
+    cursor: pointer;
+}
+
+.student {
+    margin: 25px 0 0;
+    color: #aaa4b0;
+    font-size: 12px;
+}
+
+@media (max-width: 420px) {
+    body { padding: 14px; }
+    .player { padding: 25px 18px; }
+}
